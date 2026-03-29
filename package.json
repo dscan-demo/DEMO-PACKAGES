@@ -1,0 +1,23 @@
+{
+  "name": "dscan-demo-project",
+  "version": "1.0.0",
+  "description": "Demo project for testing D-SCAN missing npm package scanner",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "lodash": "^4.17.21",
+    "fake-package-xyz123": "1.0.0",
+    "ghost-lib-does-not-exist": "^2.3.4",
+    "@scope/private-lib": "^1.0.0",
+    "custom-git-lib": "git+https://github.com/user/repo.git",
+    "file-based-lib": "file:../local-lib"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "webpack": "^5.88.0",
+    "not-a-real-dev-package": "^0.0.1",
+    "another-fake-lib-999": "3.1.4",
+    "@types/node": "^20.0.0",
+    "remote-http-lib": "https://example.com/lib.tar.gz"
+  }
+}
